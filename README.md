@@ -1,10 +1,8 @@
 # SAR Automation Tool
 
-This project was designed as a complete simulation of a real-world, production-ready system for managing Subject Access Requests (SARs). It embodies the decision-making, systems thinking, and 
-accountability expected from a Director of Privacy Engineering. Every function, log, and output was implemented to meet real compliance demands—not as an academic exercise, but as a job-ready 
-demonstration.
+A Python tool that simulates how a company handles Subject Access Requests (SARs), the requests people make to see the personal data held about them. It runs on sample data. For each request it checks consent, redacts fields based on the requester's role, writes a report, and logs the action.
 
-This is not a proof of concept. It's a fully operational privacy automation workflow built with engineering precision and regulatory alignment at its core.
+Built as a practice project for privacy and GRC work.
 
 ---
 
